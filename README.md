@@ -7,3 +7,5 @@ Play the synth with its seven capacitive touch pads or a MIDI keyboard. The enco
 This repository contains support files for Matrix Synth users. The Matrix Synth user manual describes the controls, matrix connections, presets and MIDI operation, and is intended for the repository Wiki.
 
 The **Software Update** folder is intended for firmware updates and installation instructions as they become available.
+
+A user guide for the Matrix Synth can be found in this repo's [wiki](https://github.com/algomusic/Matrix-Synth/wiki).
